@@ -18,13 +18,13 @@ logging.basicConfig(
         logging.StreamHandler()
     ]
 )
-logger = logging.getLogger("prototype")
+logger = logging.getLogger("rapid_video_gen")
 
-def run_prototype():
+def run_cli():
     """
     Runs a simplified video generation cycle.
     """
-    logger.info("Starting YouTube Automation Prototype...")
+    logger.info("Starting Rapid Video Generator...")
     
     # 1. Setup Environment
     load_dotenv()
@@ -79,6 +79,6 @@ def run_prototype():
 
 if __name__ == "__main__":
     try:
-        run_prototype()
+        run_cli()
     except Exception as e:
         logger.error(f"Prototype failed: {e}", exc_info=True)
