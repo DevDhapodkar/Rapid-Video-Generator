@@ -27,9 +27,6 @@ load_dotenv()
 
 app = FastAPI()
 
-# TODO: Remove this debug print before production
-print("DEBUG: Application starting in prototype mode...")
-
 # Setup directories
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 OUTPUT_DIR = os.path.join(BASE_DIR, "output")
@@ -45,7 +42,7 @@ HTML_CONTENT = """
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>YouTube Agent Prototype UI</title>
+    <title>Rapid Video Generator</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         .glass {
